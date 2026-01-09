@@ -1,0 +1,33 @@
+/* The file for making things look nice.*/
+
+html {
+  background-color: #282a36;
+  color: #f8f8f2;
+}
+
+h1 {
+  text-align: center;
+  font-size: 42px;
+}
+
+div {
+  display: block;
+  margin: auto;
+  width: 80%;
+  padding: 10px;
+  margin-left: auto;
+  row-gap: 10px;
+  margin-right: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.countriesContainer
+{
+  padding: 50px;
+  overflow-y: scroll;
+}
+.bookkeepingContainer
+{
+  display: inline-block;
+}
